@@ -1,3 +1,18 @@
+Frontend - .env
+สร้างไฟล์ .env ตรงที่ไฟล์ระดับเดียวกันกับพวก package.json
+
+----- โค้ด -----
+
+VITE_API_BASE_URL = http://localhost/ชื่อโฟลเดอร์ไฟล์ backend ของตัวเอง/api.php
+
+
+
+
+------------------------------------------------------------
+
+
+
+
 # Welcome to your Lovable project
 
 ## Project info
